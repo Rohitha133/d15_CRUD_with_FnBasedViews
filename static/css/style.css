@@ -1,0 +1,13 @@
+body{
+    background:gray;
+    color:white;
+}
+a{
+    color:white;
+}
+.ud{
+    color:black;
+}
+a:hover{
+    color:#023e8a;
+}
